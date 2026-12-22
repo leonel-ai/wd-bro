@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Wilmer Decker — Architectural finisher, surface artist, and custom builder in Lake Charles and Southwest Louisiana."
+    />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="msapplication-TileColor" content="#f1efe9" />
+    <meta name="theme-color" content="#f1efe9" />
+    <title>Wilmer Decker — Architectural Finishes &amp; Surface Archive</title>
+    <link rel="canonical" href="https://wilmerdecker.com/" />
+    <meta property="og:title" content="Wilmer Decker" />
+    <meta
+      property="og:description"
+      content="Architectural finishes, hand-painted signage, murals, and custom surfaces in Lake Charles, Louisiana."
+    />
+    <meta property="og:site_name" content="Wilmer Decker" />
+    <meta property="og:url" content="https://wilmerdecker.com/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Wilmer Decker" />
+    <meta
+      name="twitter:description"
+      content="Architectural finishes, hand-painted signage, murals, and custom surfaces in Lake Charles, Louisiana."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      :root {
+        --color-b0: #f1efe9;
+        --color-b5: rgba(17, 17, 17, 0.05);
+        --color-b20: rgba(17, 17, 17, 0.2);
+        --color-b40: rgba(17, 17, 17, 0.45);
+        --color-b60: rgba(17, 17, 17, 0.65);
+        --color-b100: #111111;
+        --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      }
+      html,
+      body {
+        overflow: auto !important;
+        background-color: var(--color-b0);
+        color: var(--color-b100);
+        font-family: var(--font-sans);
+      }
+      .wd-drawer[data-open="true"] {
+        opacity: 1;
+        pointer-events: auto;
+      }
+      .wd-drawer[data-open="false"] {
+        opacity: 0;
+        pointer-events: none;
+      }
+      .wd-lang-btn {
+        cursor: pointer;
+        opacity: 0.45;
+        transition: opacity 0.15s ease;
+      }
+      .wd-lang-btn[aria-pressed="true"],
+      .wd-lang-btn:hover {
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body class="site-color-defaults overflow-x-clip">
+    <main class="min-h-svh flex flex-col" id="scroller-wrapper">
+      <div id="scroller-content">
+        <article>
+          <header
+            class="w-full py-4 fixed top-0 left-0 z-50 h-20 pointer-events-none"
+          >
+            <div class="container flex items-center justify-between h-full">
+              <a
+                href="/"
+                class="logo heading-5 pointer-events-auto flex hover:opacity-40 transition-opacity"
+              >
+                <span>Wilmer Decker</span>
+              </a>
+              <div class="flex items-center gap-6 pointer-events-auto">
+                <div
+                  class="flex items-center gap-2 body-s"
+                  role="group"
+                  aria-label="Language"
+                >
+                  <button
+                    type="button"
+                    class="wd-lang-btn"
+                    data-lang-btn="en"
+                    aria-pressed="true"
+                  >
+                    En
+                  </button>
+                  <span class="text-b40" aria-hidden="true">/</span>
+                  <button
+                    type="button"
+                    class="wd-lang-btn"
+                    data-lang-btn="es"
+                    aria-pressed="false"
+                  >
+                    Es
+                  </button>
+                </div>
+                <button
+                  type="button"
+                  id="wd-menu-toggle"
+                  aria-expanded="false"
+                  aria-controls="wd-index-drawer"
+                  class="body-s hover:opacity-40 transition-opacity cursor-pointer"
+                  data-en="Index"
+                  data-es="Índice"
+                >
+                  Index
+                </button>
+              </div>
+            </div>
+          </header>
+
+          <div
+            class="flex flex-col lg:grid lg:grid-cols-12 gap-x-5 pt-16.5 pb-20 container"
+          >
+            <div class="lg:col-span-4">
+              <div class="flex flex-col py-16 pb-2">
+                <span
+                  class="body-s text-b40"
+                  data-en="[Projects]"
+                  data-es="[Proyectos]"
+                  >[Projects]</span
+                >
+              </div>
+              <a
+                href="/projects.html"
+                class="heading-4 font-medium block mt-4 lg:mt-10 hover:opacity-40 transition-opacity"
+                data-en="Datasheet"
+                data-es="Registro"
+              >
+                Datasheet
+              </a>
+              <p
+                class="body-s text-b60 mt-4 max-w-56"
+                data-en="Lake Charles &amp; Southwest Louisiana. 20+ years of custom remodeling, architectural finishes, murals, and hand-built work."
+                data-es="Lake Charles y el suroeste de Luisiana. Más de 20 años de remodelación a medida, acabados arquitectónicos, murales y trabajo hecho a mano."
+              >
+                Lake Charles &amp; Southwest Louisiana. 20+ years of custom
+                remodeling, architectural finishes, murals, and hand-built work.
+              </p>
+            </div>
+
+            <div class="lg:col-span-6 lg:self-start">
+              <div class="flex flex-col py-16 pb-2">
+                <span
+                  class="body-s text-b40"
+                  data-en="[Materials]"
+                  data-es="[Materiales]"
+                  >[Materials]</span
+                >
+              </div>
+              <div class="space-y-8 mt-4 lg:mt-10">
+                <div class="flex flex-col gap-y-1">
+                  <a
+                    href="/projects.html?category=murals-signage"
+                    class="group flex items-center gap-2 hover:opacity-40 transition-opacity"
+                  >
+                    <span
+                      class="heading-4"
+                      data-en="Murals_Signage"
+                      data-es="Murales_Rotulación"
+                      >Murals_Signage</span
+                    >
+                    <span class="subtitle-m text-b20">(v1)</span>
+                  </a>
+                  <a
+                    href="/projects.html?category=architectural-painting"
+                    class="group flex items-center gap-2 hover:opacity-40 transition-opacity"
+                  >
+                    <span
+                      class="heading-4"
+                      data-en="Architectural_Painting"
+                      data-es="Pintura_Arquitectónica"
+                      >Architectural_Painting</span
+                    >
+                    <span class="subtitle-m text-b20">(v1)</span>
+                  </a>
+                  <a
+                    href="/projects.html?category=millwork-doors"
+                    class="group flex items-center gap-2 hover:opacity-40 transition-opacity"
+                  >
+                    <span
+                      class="heading-4"
+                      data-en="Millwork_Doors"
+                      data-es="Carpintería_Puertas"
+                      >Millwork_Doors</span
+                    >
+                    <span class="subtitle-m text-b20">(v1)</span>
+                  </a>
+                  <a
+                    href="/projects.html?category=custom-remodeling"
+                    class="group flex items-center gap-2 hover:opacity-40 transition-opacity"
+                  >
+                    <span
+                      class="heading-4"
+                      data-en="Custom_Remodeling"
+                      data-es="Remodelación_A_Medida"
+                      >Custom_Remodeling</span
+                    >
+                    <span class="subtitle-m text-b20">(v1)</span>
+                  </a>
+                </div>
+
+                <div class="flex flex-col gap-y-1">
+                  <a
+                    href="/projects.html?category=floors-tile"
+                    class="group flex items-center gap-2 hover:opacity-40 transition-opacity"
+                  >
+                    <span
+                      class="heading-4"
+                      data-en="Floors_Tile"
+                      data-es="Pisos_Azulejo"
+                      >Floors_Tile</span
+                    >
+                    <span class="subtitle-m text-b20">(v1)</span>
+                  </a>
+                  <a
+                    href="/projects.html?category=custom-builds"
+                    class="group flex items-center gap-2 hover:opacity-40 transition-opacity"
+                  >
+                    <span
+                      class="heading-4"
+                      data-en="Custom_Builds"
+                      data-es="Obra_A_Medida"
+                      >Custom_Builds</span
+                    >
+                    <span class="subtitle-m text-b20">(v1)</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-2">
+              <div class="flex flex-col py-16 pb-2">
+                <span class="body-s text-b40">[Info]</span>
+              </div>
+              <nav class="flex flex-col mt-4 lg:mt-8.5" aria-label="Info">
+                <div class="flex flex-col gap-y-1">
+                  <a
+                    href="about.html"
+                    class="body-s hover:opacity-40 transition-opacity"
+                    data-en="About"
+                    data-es="Acerca"
+                  >
+                    About
+                  </a>
+                  <a
+                    href="contact.html"
+                    class="body-s hover:opacity-40 transition-opacity"
+                    data-en="Contact"
+                    data-es="Contacto"
+                  >
+                    Contact
+                  </a>
+                </div>
+              </nav>
+            </div>
+          </div>
+
+          <div
+            id="wd-index-drawer"
+            data-open="false"
+            aria-hidden="true"
+            class="wd-drawer fixed inset-0 z-40 overflow-y-auto no-scrollbar transition-opacity duration-200 lg:pt-20"
+          >
+            <div class="flex min-h-full">
+              <button
+                type="button"
+                id="wd-drawer-backdrop"
+                aria-label="Close index"
+                class="flex-1 shrink-0 min-w-14 cursor-pointer"
+              ></button>
+              <div
+                class="bg-b0/80 backdrop-blur-[20px] px-5 lg:px-14.5 py-24 lg:py-15 w-full max-w-2xl"
+              >
+                <div class="flex items-center justify-between mb-8">
+                  <span
+                    class="body-s text-b40"
+                    data-en="[Archive Index]"
+                    data-es="[Índice del Archivo]"
+                    >[Archive Index]</span
+                  >
+                  <button
+                    type="button"
+                    id="wd-menu-close"
+                    class="body-s hover:opacity-40 transition-opacity cursor-pointer"
+                    data-en="Close"
+                    data-es="Cerrar"
+                  >
+                    Close
+                  </button>
+                </div>
+
+                <div class="space-y-8">
+                  <div>
+                    <span
+                      class="body-s text-b40 block mb-2"
+                      data-en="[Disciplines]"
+                      data-es="[Disciplinas]"
+                      >[Disciplines]</span
+                    >
+                    <ul class="space-y-1">
+                      <li>
+                        <a
+                          href="/projects.html?category=custom-remodeling"
+                          class="body-s hover:opacity-40"
+                          data-en="Custom Remodeling"
+                          data-es="Remodelación a Medida"
+                        >
+                          Custom Remodeling
+                        </a>
+                        <a
+                          href="/projects.html?category=murals-signage"
+                          class="body-s hover:opacity-40"
+                          data-en="Murals &amp; Commercial Signage"
+                          data-es="Murales y Rotulación Comercial"
+                        >
+                          Murals &amp; Commercial Signage
+                        </a>
+                      </li>
+                      <li>
+                        <a
+                          href="/projects.html?category=architectural-painting"
+                          class="body-s hover:opacity-40"
+                          data-en="Interior, Trim, Stipple &amp; Color Matching"
+                          data-es="Interior, Molduras, Estipulado y Match de Color"
+                        >
+                          Interior, Trim, Stipple &amp; Color Matching
+                        </a>
+                      </li>
+                      <li>
+                        <a
+                          href="/projects.html?category=millwork-doors"
+                          class="body-s hover:opacity-40"
+                          data-en="Door Refinishing &amp; Mantels"
+                          data-es="Restauración de Puertas y Repisas"
+                        >
+                          Door Refinishing &amp; Mantels
+                        </a>
+                      </li>
+                      <li>
+                        <a
+                          href="/projects.html?category=floors-tile"
+                          class="body-s hover:opacity-40"
+                          data-en="Tile, Flooring &amp; Surface Artwork"
+                          data-es="Azulejo, Pisos y Arte en Superficie"
+                        >
+                          Tile, Flooring &amp; Surface Artwork
+                        </a>
+                      </li>
+                      <li>
+                        <a
+                          href="/projects.html?category=custom-builds"
+                          class="body-s hover:opacity-40"
+                          data-en="Concrete Fire Pits &amp; One-Off Builds"
+                          data-es="Fogatas de Concreto y Piezas Únicas"
+                        >
+                          Concrete Fire Pits &amp; One-Off Builds
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div>
+                    <span
+                      class="body-s text-b40 block mb-2"
+                      data-en="[Selected Entries]"
+                      data-es="[Entradas Seleccionadas]"
+                      >[Selected Entries]</span
+                    >
+                    <ul class="space-y-1">
+                      <li>
+                        <a
+                          href="/projects.html"
+                          class="flex gap-3.5 hover:opacity-40"
+                        >
+                          <span class="text-b60 w-8 shrink-0 body-s-number"
+                            >001</span
+                          >
+                          <span
+                            class="uppercase body-s"
+                            data-en="Datasheet Archive (Post-Christmas Case Studies)"
+                            data-es="Registro de Proyectos (Casos de Estudio)"
+                          >
+                            Datasheet Archive (Post-Christmas Case Studies)
+                          </span>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div>
+                    <span class="body-s text-b40 block mb-2">[Info]</span>
+                    <div class="flex flex-col gap-y-1">
+                      <a
+                        href="/about.html"
+                        class="body-s hover:opacity-40"
+                        data-en="About"
+                        data-es="Acerca"
+                        >About</a
+                      >
+                      <a
+                        href="/contact.html"
+                        class="body-s hover:opacity-40"
+                        data-en="Contact"
+                        data-es="Contacto"
+                        >Contact</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <script>
+      (function () {
+        const drawer = document.getElementById("wd-index-drawer");
+        const toggle = document.getElementById("wd-menu-toggle");
+        const backdrop = document.getElementById("wd-drawer-backdrop");
+        const closeBtn = document.getElementById("wd-menu-close");
+
+        if (drawer && toggle) {
+          function setOpen(open) {
+            drawer.dataset.open = open ? "true" : "false";
+            drawer.setAttribute("aria-hidden", open ? "false" : "true");
+            toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          }
+
+          toggle.addEventListener("click", () =>
+            setOpen(drawer.dataset.open !== "true"),
+          );
+          backdrop?.addEventListener("click", () => setOpen(false));
+          closeBtn?.addEventListener("click", () => setOpen(false));
+          document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") setOpen(false);
+          });
+        }
+
+        const langBtns = document.querySelectorAll("[data-lang-btn]");
+        const i18nEls = document.querySelectorAll("[data-en][data-es]");
+
+        function setLang(lang) {
+          const safeLang = lang === "es" ? "es" : "en";
+          document.documentElement.lang = safeLang;
+          try {
+            localStorage.setItem("wd_lang", safeLang);
+          } catch (e) {}
+
+          i18nEls.forEach((el) => {
+            const val = el.getAttribute("data-" + safeLang);
+            if (val !== null) el.textContent = val;
+          });
+
+          langBtns.forEach((btn) => {
+            btn.setAttribute(
+              "aria-pressed",
+              btn.dataset.langBtn === safeLang ? "true" : "false",
+            );
+          });
+        }
+
+        langBtns.forEach((btn) => {
+          btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
+        });
+
+        let saved = "en";
+        try {
+          saved = localStorage.getItem("wd_lang") || "en";
+        } catch (e) {}
+        setLang(saved);
+      })();
+    </script>
+  </body>
+</html>
