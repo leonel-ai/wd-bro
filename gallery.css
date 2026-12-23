@@ -1,5 +1,13 @@
+.img-box {
+  position: relative;
+  margin-bottom: 0.875rem;
+}
+
 img {
   width: 100%;
+  max-width: 100%;
+  display: block;
+  height: auto;
 }
 
 section#gallery {
