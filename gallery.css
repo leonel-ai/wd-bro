@@ -4,11 +4,12 @@ img {
 
 section#gallery {
   text-align: center;
-  padding: 2rem 3%;
+  padding: 0;
+  margin-top: 0;
 }
 
 section#gallery img:not(:last-child) {
-  margin-bottom: 1rem;
+  margin-bottom: 0.875rem;
 }
 
 section#gallery img {
@@ -36,8 +37,9 @@ section#gallery img {
 /* MEDIA QUERIES */
 /* Tablets */
 @media screen and (min-width: 480px) {
+  /*  SECTION#gallery  */
   section#gallery {
-    padding: 2rem 10% 10%;
+    column-gap: 0.875rem;
   }
 }
 
@@ -46,8 +48,6 @@ section#gallery img {
   /*  SECTION#gallery  */
   section#gallery {
     columns: 2;
-    column-gap: 1rem;
-    padding: 2rem 10% 10%;
   }
 }
 
@@ -56,7 +56,12 @@ section#gallery img {
   /*  SECTION#gallery  */
   section#gallery {
     columns: 3;
-    column-gap: 1.5rem;
-    padding: 2rem 10% 10%;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  /*  SECTION#gallery  */
+  section#gallery {
+    columns: 4;
   }
 }
